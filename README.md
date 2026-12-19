@@ -93,7 +93,7 @@ LLM Security Testing/
 Clone the repository:
 
 ```bash
-git clone https://github.com/abdulfadhil/llm-security-testing.git
+git clone https://github.com/abdulfadhilm/llm-security-testing.git
 cd llm-security-testing
 ```
 
